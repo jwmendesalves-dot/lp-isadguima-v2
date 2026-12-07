@@ -76,12 +76,13 @@ blockquote em{color:var(--tan)}
 .sign{margin-top:26px;font-size:14px;color:var(--creme2)}
 .sign b{color:var(--creme)}
 
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
-.cards article{background:var(--bg2);border:1px solid var(--linha);border-radius:20px;padding:34px 30px 36px;transition:transform .3s,border-color .3s}
-.cards article:hover{transform:translateY(-4px);border-color:rgba(201,162,122,.5)}
-.cards .n{font-family:"Instrument Serif",serif;font-style:italic;font-size:44px;color:var(--tan);line-height:1}
-.cards h3{font-size:21px;font-weight:600;margin-top:22px;letter-spacing:-.01em}
-.cards p{color:var(--creme2);font-size:15px;line-height:1.65;margin-top:10px}
+.jeito{list-style:none;margin-top:60px;border-bottom:1px solid var(--linha)}
+.jeito li{position:relative;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding:44px 0 44px 46px;border-top:1px solid var(--linha)}
+.jeito li::before{content:"★";position:absolute;left:0;top:50%;transform:translateY(-50%);color:var(--tan);font-size:22px}
+/* sublinhado por linha, igual aos textos dos carrosséis dela */
+.frase span{font-weight:800;font-size:clamp(26px,3.2vw,42px);line-height:1.22;letter-spacing:-.025em;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px;text-decoration-color:rgba(239,228,207,.55)}
+.nota{color:var(--creme2);font-size:16px;line-height:1.7;max-width:420px}
+.nota em{display:block;margin-top:8px;font-size:20px;color:var(--creme)}
 
 .feed-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
 .feed{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
@@ -111,7 +112,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   .capa{justify-self:center;max-width:400px}
   .capa figcaption{left:12px;bottom:-22px}
   .sobre{grid-template-columns:1fr;gap:40px}
-  .cards{grid-template-columns:1fr}
+  .jeito li{grid-template-columns:1fr;gap:14px;padding:34px 0 34px 34px}
+  .jeito li::before{top:44px;transform:none;font-size:18px}
   .feed{grid-template-columns:repeat(2,1fr)}
   section{padding:90px 0}
 }
@@ -178,11 +180,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section id="como" style="padding-top:0"><div class="wrap">
   <p class="eyebrow rv">Como eu trabalho</p>
   <h2 class="rv d1">O plano começa pela <em>sua rotina</em></h2>
-  <div class="cards">
-    <article class="rv"><span class="n">01</span><h3>Sua semana primeiro</h3><p>Eu olho seus horários, o que você come hoje e o que você gosta de comer antes de sugerir qualquer mudança.</p></article>
-    <article class="rv d1"><span class="n">02</span><h3>Pizza entra no plano</h3><p>Vinho e sobremesa também. Antes de cortar alguma coisa, a gente descobre se aquela fome é física ou emocional.</p></article>
-    <article class="rv d2"><span class="n">03</span><h3>Formação</h3><p>Pós-graduada em Obesidade e Emagrecimento pelo Einstein. Nutricionista com CRN 26376.</p></article>
-  </div>
+  <ol class="jeito">
+    <li class="rv"><p class="frase"><span>sim, eu vou perguntar dos seus horários.</span></p><p class="nota">Antes de sugerir qualquer mudança, eu olho como é a sua semana, o que você come hoje e o que gosta de comer. <em>(o plano vem depois disso)</em></p></li>
+    <li class="rv"><p class="frase"><span>sim, a pizza entra no plano.</span></p><p class="nota">Vinho e sobremesa também. Antes de cortar alguma coisa, a gente descobre se aquela fome é física ou emocional.</p></li>
+    <li class="rv"><p class="frase"><span>sim, eu estudei pra isso.</span></p><p class="nota">Pós-graduada em Obesidade e Emagrecimento pelo Einstein. Nutricionista com CRN 26376.</p></li>
+  </ol>
 </div></section>
 
 <section id="feed" style="padding-top:0"><div class="wrap">
