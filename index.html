@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isadora Guimarães — Nutricionista | CRN 26376</title>
+<meta name="description" content="Isadora Guimarães, nutricionista pós-graduada em Obesidade e Emagrecimento pelo Einstein. Rotina, alimentação e uma relação leve com a comida. Agende pelo WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#16110e">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#16110e;--bg2:#211a15;--creme:#efe4cf;--creme2:rgba(239,228,207,.68);--linha:rgba(239,228,207,.14);--tan:#c9a27a}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--bg);color:var(--creme);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+/* grão leve, como nos posts dela */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(22,17,14,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--linha)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+.brand b{font-weight:800}
+.links{display:flex;gap:28px;font-size:14px;color:var(--creme2)}
+.links a:hover{color:var(--creme)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--creme);color:var(--bg);font-weight:600;font-size:15px;padding:16px 26px;border-radius:999px;white-space:nowrap;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:#fff}
+.btn svg{width:19px;height:19px;fill:currentColor}
+.btn.line{background:transparent;color:var(--creme);border:1px solid var(--linha)}
+.btn.line:hover{border-color:var(--creme);background:transparent}
+nav .btn{padding:11px 18px;font-size:14px}
+
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:110px 0 70px}
+.kicker{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--tan);font-weight:600}
+.kicker::before{content:"";width:28px;height:1px;background:var(--tan)}
+h1{margin:26px 0 24px;line-height:.86;letter-spacing:-.02em}
+h1 .s{display:block;font-family:"Instrument Serif",serif;font-size:clamp(64px,9vw,128px)}
+h1 .b{display:block;font-weight:800;font-size:clamp(46px,7.2vw,104px);letter-spacing:-.045em;line-height:.9}
+h1 .m{display:block;text-align:right;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(40px,5vw,70px);color:var(--tan);margin-top:6px}
+.hero p{font-size:clamp(16px,1.5vw,18px);line-height:1.7;color:var(--creme2);max-width:470px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.creds span{font-size:13px;padding:9px 14px;border:1px solid var(--linha);border-radius:999px;color:var(--creme2)}
+.creds span b{color:var(--creme);font-weight:600}
+.capa{position:relative;justify-self:end;width:100%;max-width:460px}
+.capa img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.capa .star{position:absolute;color:var(--creme);font-size:30px;line-height:1;animation:tw 3s ease-in-out infinite}
+.capa .s1{top:-14px;left:-14px}.capa .s2{bottom:18%;right:-16px;font-size:22px;animation-delay:1.2s}
+@keyframes tw{50%{transform:scale(.7) rotate(20deg);opacity:.6}}
+.capa figcaption{position:absolute;left:-28px;bottom:28px;background:var(--bg2);border:1px solid var(--linha);border-radius:14px;padding:14px 18px;font-size:13px;line-height:1.45;max-width:230px;color:var(--creme2)}
+.capa figcaption b{display:block;color:var(--creme);font-family:"Instrument Serif",serif;font-weight:400;font-size:22px}
+
+.strip{border-block:1px solid var(--linha);overflow:hidden;padding:20px 0}
+.track{display:flex;gap:56px;width:max-content;animation:slide 32s linear infinite;font-family:"Instrument Serif",serif;font-size:clamp(24px,3vw,34px);white-space:nowrap}
+.track span::after{content:"★";font-size:.6em;color:var(--tan);margin-left:56px;vertical-align:middle}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:120px 0}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--tan);font-weight:600}
+h2{font-weight:800;font-size:clamp(34px,4.6vw,60px);letter-spacing:-.035em;line-height:1;margin-top:14px}
+h2 em{font-size:1.1em;letter-spacing:-.01em}
+.lead{font-size:17px;line-height:1.75;color:var(--creme2);max-width:540px;margin-top:20px}
+
+.sobre{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.sobre .ph img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:top}
+blockquote{font-family:"Instrument Serif",serif;font-size:clamp(30px,3.6vw,48px);line-height:1.12;margin-top:22px}
+blockquote em{color:var(--tan)}
+.sign{margin-top:26px;font-size:14px;color:var(--creme2)}
+.sign b{color:var(--creme)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.cards article{background:var(--bg2);border:1px solid var(--linha);border-radius:20px;padding:34px 30px 36px;transition:transform .3s,border-color .3s}
+.cards article:hover{transform:translateY(-4px);border-color:rgba(201,162,122,.5)}
+.cards .n{font-family:"Instrument Serif",serif;font-style:italic;font-size:44px;color:var(--tan);line-height:1}
+.cards h3{font-size:21px;font-weight:600;margin-top:22px;letter-spacing:-.01em}
+.cards p{color:var(--creme2);font-size:15px;line-height:1.65;margin-top:10px}
+
+.feed-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.feed{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:48px}
+.feed a{position:relative;border-radius:14px;overflow:hidden;display:block}
+.feed img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .6s}
+.feed a:hover img{transform:scale(1.04)}
+
+.final{position:relative;text-align:center;border:1px solid var(--linha);border-radius:28px;padding:100px 28px;background:radial-gradient(60% 80% at 50% 0%,rgba(201,162,122,.16),transparent 70%),var(--bg2)}
+.final h2{font-size:clamp(40px,6vw,80px);max-width:820px;margin:16px auto 0}
+.final p{color:var(--creme2);margin:20px auto 0;max-width:460px;line-height:1.7}
+.final .cta{justify-content:center}
+
+footer{padding:40px 0 110px;font-size:13px;color:var(--creme2)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--linha);padding-top:28px}
+
+.zap{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(37,211,102,.55);transition:transform .25s}
+.zap:hover{transform:scale(1.07)}
+.zap svg{width:30px;height:30px;fill:#fff}
+
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:900px){
+  .links{display:none}
+  .hero{grid-template-columns:1fr;gap:44px;padding-top:100px;min-height:auto}
+  .capa{justify-self:center;max-width:400px}
+  .capa figcaption{left:12px;bottom:-22px}
+  .sobre{grid-template-columns:1fr;gap:40px}
+  .cards{grid-template-columns:1fr}
+  .feed{grid-template-columns:repeat(2,1fr)}
+  section{padding:90px 0}
+}
+@media (max-width:440px){
+  .wrap{padding:0 18px}
+  .wrap.hero{padding:96px 18px 60px}  /* .wrap acima zeraria o respiro do topo */
+  .kicker{letter-spacing:.16em}
+  nav .btn{display:none}
+  .cta .btn{flex:1 1 100%}
+  .final{padding:72px 20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand" href="#topo"><b>Isadora</b> Guimarães</a>
+  <div class="links"><a href="#sobre">Sobre</a><a href="#como">Como eu trabalho</a><a href="#feed">Conteúdo</a></div>
+  <a class="btn" href="https://wa.me/message/E54ZWBAVF5XUF1" target="_blank" rel="noopener">Agendar consulta</a>
+</div></nav>
+
+<main id="topo">
+<div class="wrap hero">
+  <div>
+    <p class="kicker rv">Nutricionista · CRN 26376</p>
+    <h1 class="rv d1"><span class="s">Sim, eu sou</span><span class="b">nutricionista,</span><span class="m">mas…</span></h1>
+    <p class="rv d2">A sua relação com a comida dá pra ser leve. Rotina, alimentação e um plano que cabe na vida real, sem culpa pela pizza do fim de semana.</p>
+    <div class="cta rv d3">
+      <a class="btn" href="https://wa.me/message/E54ZWBAVF5XUF1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Agendar pelo WhatsApp</a>
+      <a class="btn line" href="https://www.instagram.com/isadguima" target="_blank" rel="noopener">Ver o Instagram</a>
+    </div>
+    <div class="creds rv d3">
+      <span><b>Pós-graduada</b> em Obesidade e Emagrecimento</span>
+      <span><b>Einstein</b></span>
+      <span><b>Consultas</b> abertas</span>
+    </div>
+  </div>
+  <figure class="capa rv d2">
+    <img src="img/capa.webp" width="1080" height="1350" alt="Isadora Guimarães sentada, com o título Sim, eu sou nutricionista, mas…" fetchpriority="high">
+    <span class="star s1" aria-hidden="true">★</span><span class="star s2" aria-hidden="true">★</span>
+    <figcaption><b>O processo não é perfeito</b>(e nem deveria ser)</figcaption>
+  </figure>
+</div>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>às vezes eu só quero a pizza</span><span>sobremesa pode coexistir</span><span>fome física x emocional</span><span>rotina de verdade</span><span>comida sem drama</span>
+  <span>às vezes eu só quero a pizza</span><span>sobremesa pode coexistir</span><span>fome física x emocional</span><span>rotina de verdade</span><span>comida sem drama</span>
+</div></div>
+
+<section id="sobre"><div class="wrap sobre">
+  <div class="ph rv"><img src="img/sobre.webp" width="1080" height="1350" alt="Isadora Guimarães sorrindo" loading="lazy"></div>
+  <div>
+    <p class="eyebrow rv">Sobre mim</p>
+    <blockquote class="rv d1">“Quanto mais eu aprendi sobre alimentação, <em>menos dramática</em> ela ficou.”</blockquote>
+    <p class="lead rv d2">Eu sei quantas calorias têm uma taça de vinho. Essa informação só não foi convidada pro seu jantar de terça. Meu trabalho é te ajudar a comer bem sem transformar cada refeição numa prova.</p>
+    <p class="sign rv d3"><b>Isadora Guimarães</b> · Nutricionista, CRN 26376</p>
+  </div>
+</div></section>
+
+<section id="como" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow rv">Como eu trabalho</p>
+  <h2 class="rv d1">Nutrição que cabe na <em>sua vida</em>.</h2>
+  <div class="cards">
+    <article class="rv"><span class="n">01</span><h3>Rotina de verdade</h3><p>Um plano montado em cima da sua semana, dos seus horários e do que você gosta de comer.</p></article>
+    <article class="rv d1"><span class="n">02</span><h3>Comida sem culpa</h3><p>Pizza, vinho e sobremesa entram no plano. Entender a fome é mais útil do que proibir.</p></article>
+    <article class="rv d2"><span class="n">03</span><h3>Base científica</h3><p>Pós-graduada em Obesidade e Emagrecimento pelo Einstein. Leveza, com método.</p></article>
+  </div>
+</div></section>
+
+<section id="feed" style="padding-top:0"><div class="wrap">
+  <div class="feed-head">
+    <div><p class="eyebrow rv">No meu Instagram</p><h2 class="rv d1">Sim, eu sou nutri, <em>mas…</em></h2></div>
+    <a class="btn line rv" href="https://www.instagram.com/isadguima" target="_blank" rel="noopener">@isadguima</a>
+  </div>
+  <div class="feed">
+    <a class="rv" href="https://www.instagram.com/p/DcL_eyACfg8/" target="_blank" rel="noopener"><img src="img/f1.webp" width="1080" height="1350" alt="Post: às vezes eu como porque tô triste mesmo" loading="lazy"></a>
+    <a class="rv d1" href="https://www.instagram.com/p/DcL_eyACfg8/" target="_blank" rel="noopener"><img src="img/f2.webp" width="1080" height="1350" alt="Post: às vezes eu só quero a pizza e ponto final" loading="lazy"></a>
+    <a class="rv d2" href="https://www.instagram.com/p/DcL_eyACfg8/" target="_blank" rel="noopener"><img src="img/f3.webp" width="1080" height="1350" alt="Post: eu sei quantas calorias têm uma taça de vinho" loading="lazy"></a>
+    <a class="rv d3" href="https://www.instagram.com/p/DcL_eyACfg8/" target="_blank" rel="noopener"><img src="img/f4.webp" width="1080" height="1350" alt="Post: sim, eu já estou satisfeita, sim, eu ainda como a sobremesa" loading="lazy"></a>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="final rv">
+    <p class="eyebrow">Consultas abertas</p>
+    <h2>Bora deixar sua alimentação <em>mais leve?</em></h2>
+    <p>Me chama no WhatsApp para saber horários, valores e como funciona o acompanhamento.</p>
+    <div class="cta"><a class="btn" href="https://wa.me/message/E54ZWBAVF5XUF1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Isadora Guimarães · Nutricionista · CRN 26376</span>
+  <a href="https://www.instagram.com/isadguima" target="_blank" rel="noopener">@isadguima</a>
+</div></footer>
+
+<a class="zap" href="https://wa.me/message/E54ZWBAVF5XUF1" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>30),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// topo aparece já no carregamento, sem depender do observer
+requestAnimationFrame(()=>document.querySelectorAll('.hero .rv').forEach(el=>el.classList.add('in')));
+</script>
+</body>
+</html>
